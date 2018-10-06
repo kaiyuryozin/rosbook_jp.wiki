@@ -237,16 +237,3 @@ ROSの最新バージョンへの移行を考える際、まず自分が使用�
 \end{itemize}
 
 %-------------------------------------------------------------------------------
-© 2018 GitHub, Inc.
-Terms
-Privacy
-Security
-Status
-Help
-Contact GitHub
-Pricing
-API
-Training
-Blog
-About
-Press h to open a hovercard with more details.
